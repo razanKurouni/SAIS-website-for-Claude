@@ -1,0 +1,16 @@
+{
+  "projectId": "prj_pNCPa1tWjt6ibeyBY0VdzNUGzsoJ",
+  "orgId": "team_R1NJcZDvg3GM77FmXQRdUFq3",
+  "projectName": "sais-website",
+  "settings": {
+    "createdAt": 1777356107834,
+    "framework": "nextjs",
+    "devCommand": null,
+    "installCommand": null,
+    "buildCommand": null,
+    "outputDirectory": null,
+    "rootDirectory": null,
+    "directoryListing": false,
+    "nodeVersion": "24.x"
+  }
+}
